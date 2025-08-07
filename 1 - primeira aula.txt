@@ -1,0 +1,6 @@
+Tipagem Dinâmica e Tipagem Estática: 
+
+* Em linguagens com tipagem Dinâmica...
+	- O tipo de uma variável é associado com o seu valor e não é explicitamente declarado
+	- O tipo de uma variável pode ser alterado livremente durante a execução do código
+* Exemplo de uma linguagem com Tipagem Dinâmica (javascript)
